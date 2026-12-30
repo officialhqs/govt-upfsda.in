@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visit YouTube</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #0d0d0d;
+            font-family: Arial, sans-serif;
+        }
+
+        .youtube-btn {
+            display: inline-block;
+            padding: 18px 45px;
+            background: #ff0033;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.15);
+            box-shadow: 0 8px 25px rgba(255, 0, 51, 0.25);
+            transition: all 0.3s ease;
+        }
+
+        .youtube-btn:hover {
+            background: #e6002e;
+            transform: translateY(-4px);
+            box-shadow: 0 12px 35px rgba(255, 0, 51, 0.4);
+        }
+
+        .youtube-btn:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body>
+
+    <a
+        href="https://www.youtube.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="youtube-btn"
+    >
+        Visit YouTube →
+    </a>
+
+</body>
+</html>
